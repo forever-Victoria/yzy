@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "data_source": "simulated",
+  "is_simulation": true,
+  "block_id": "S01_B11",
+  "recording_order": 12,
+  "subject_id": "S01",
+  "collection_type": "formal",
+  "video_dir": "video",
+  "video_dir_workspace_relative": "formal/S01/S01_B11/video",
+  "video_start_confirmed": false,
+  "video_stop_confirmed": false,
+  "video_enabled": true,
+  "video_settings": {
+    "device": null,
+    "resolution": null,
+    "nominal_fps": null,
+    "source": "not_provided",
+    "note": "以上为人工填写的设备/标称参数，不是实测帧率；不代表视频文件名或导入状态。"
+  },
+  "event_links": {
+    "video_start_cue": null,
+    "video_start_confirmed": null,
+    "sync_start_cue": null,
+    "sync_start_confirmed": null,
+    "sync_end_cue": null,
+    "sync_end_confirmed": null,
+    "video_stop_cue": null,
+    "video_stop_confirmed": null
+  },
+  "notes": [
+    "video/ 为预建空目录，不包含占位文件；不记录或检查实际视频文件名、导入状态或文件存在性。",
+    "开始/停止视频提示时间与人工确认时间仅作后续同步参考，不等于视频帧时间戳。",
+    "中止：记录者中止本组；video_start_confirmed=False，video_stop_confirmed=False"
+  ]
+}

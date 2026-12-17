@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "tool": "BalanceCollector workbench",
+  "software_version": "0.1.0",
+  "session_id": "imu",
+  "mode": "simulated",
+  "data_source": "simulated",
+  "status": "completed",
+  "is_final": true,
+  "stop_note": "本组正常结束，完成 5/5 次",
+  "device": {
+    "name": "SIMULATED_IMU",
+    "address": "SIMULATED",
+    "notify_uuid": "SIMULATED",
+    "write_uuid": null
+  },
+  "rate_configuration": {
+    "configured_rate_hz": 100,
+    "source": "command_sent",
+    "note": "本工具已发送解锁、设置回传速率、保存配置指令；实际速率仍以 measured 中实测接收速率为准。"
+  },
+  "start": {
+    "monotonic_ns": 1000000000,
+    "utc": "2026-01-01T00:00:00.000000+00:00",
+    "elapsed_s": 0.0
+  },
+  "end": {
+    "monotonic_ns": 93800000000,
+    "utc": "2026-01-01T00:01:32.800000+00:00",
+    "elapsed_s": 92.8
+  },
+  "duration_s": 92.8,
+  "counts": {
+    "notifications": 2317,
+    "valid_samples": 9268,
+    "register_frames": 0,
+    "parse_anomalies": 0,
+    "notification_bytes": 185360,
+    "sample_rows_written": 9268,
+    "notification_rows_written": 2317
+  },
+  "measured": {
+    "average_valid_sample_rate_hz": 99.903,
+    "average_valid_sample_interval_ms": 10.01,
+    "average_notification_rate_hz": 24.968,
+    "average_notification_interval_ms": 40.052,
+    "valid_samples_per_notification": 4.0,
+    "max_notification_gap_s": 0.06,
+    "max_valid_sample_gap_s": 0.06,
+    "first_valid_sample_elapsed_s": 0.04,
+    "last_valid_sample_elapsed_s": 92.8,
+    "first_notification_elapsed_s": 0.04,
+    "last_notification_elapsed_s": 92.8,
+    "long_notification_gaps_threshold_s": 1.0,
+    "long_notification_gaps": [],
+    "total_duration_s": 92.8
+  },
+  "parse_anomalies": [],
+  "disconnects": [],
+  "interruptions": [],
+  "commands": [],
+  "notes": [
+    "阶段 2 工作台采集（单独组目录）。"
+  ],
+  "time_base_note": "receive_monotonic_ns 来自采集程序所在电脑的 time.monotonic_ns() 同一单调时钟，仅在同一运行环境中可比较，跨程序重启不等价于绝对时间；receive_utc 为对应 UTC 时间，用于追踪真实日期。接收时间不是传感器真实采样时间；同一通知内的多帧拥有相同接收时间。",
+  "rate_note": "有效接收速率按相邻有效样本的接收时间差估算，是电脑端接收时间统计，不是传感器真实采样时刻；协议没有样本序号，无法据此计算精确传输丢包率。"
+}

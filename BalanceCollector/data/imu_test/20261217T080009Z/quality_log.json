@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "tool": "BalanceCollector imu_test",
+  "software_version": "0.1.0",
+  "session_id": "20261217T080009Z",
+  "mode": "real_ble",
+  "data_source": "real_device",
+  "status": "completed",
+  "is_final": true,
+  "stop_note": "达到设定采集时长 65.0 秒",
+  "device": {
+    "name": "WT901BLE67",
+    "address": "DA:78:24:DA:D8:C9",
+    "notify_uuid": "0000ffe4-0000-1000-8000-00805f9a34fb",
+    "write_uuid": "0000ffe9-0000-1000-8000-00805f9a34fb",
+    "services": [
+      {
+        "uuid": "00001800-0000-1000-8000-00805f9b34fb",
+        "description": "Generic Access Profile",
+        "characteristics": [
+          {
+            "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+            "description": "Device Name",
+            "properties": [
+              "read",
+              "write"
+            ]
+          },
+          {
+            "uuid": "00002a01-0000-1000-8000-00805f9b34fb",
+            "description": "Appearance",
+            "properties": [
+              "read"
+            ]
+          },
+          {
+            "uuid": "00002a04-0000-1000-8000-00805f9b34fb",
+            "description": "Peripheral Preferred Connection Parameters",
+            "properties": [
+              "read"
+            ]
+          },
+          {
+            "uuid": "00002aa6-0000-1000-8000-00805f9b34fb",
+            "description": "Central Address Resolution",
+            "properties": [
+              "read"
+            ]
+          }
+        ]
+      },
+      {
+        "uuid": "00001801-0000-1000-8000-00805f9b34fb",
+        "description": "Generic Attribute Profile",
+        "characteristics": []
+      },
+      {
+        "uuid": "0000ffe5-0000-1000-8000-00805f9a34fb",
+        "description": "Unknown",
+        "characteristics": [
+          {
+            "uuid": "0000ffe9-0000-1000-8000-00805f9a34fb",
+            "description": "Unknown",
+            "properties": [
+              "write",
+              "write-without-response"
+            ]
+          },
+          {
+            "uuid": "0000ffe4-0000-1000-8000-00805f9a34fb",
+            "description": "Unknown",
+            "properties": [
+              "notify"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rate_configuration": {
+    "configured_rate_hz": 100,
+    "source": "command_sent",
+    "note": "本工具已发送解锁、设置回传速率、保存配置指令；实际速率仍以 measured 中实测接收速率为准。"
+  },
+  "start": {
+    "monotonic_ns": 751721397846500,
+    "utc": "2026-12-17T08:00:09.930046+00:00",
+    "elapsed_s": 0.0
+  },
+  "end": {
+    "monotonic_ns": 751786478379100,
+    "utc": "2026-12-17T08:01:15.010577+00:00",
+    "elapsed_s": 65.080533
+  },
+  "duration_s": 65.080533,
+  "counts": {
+    "notifications": 1613,
+    "valid_samples": 6452,
+    "register_frames": 0,
+    "parse_anomalies": 0,
+    "notification_bytes": 129040,
+    "sample_rows_written": 6452,
+    "notification_rows_written": 1613
+  },
+  "measured": {
+    "average_valid_sample_rate_hz": 99.406,
+    "average_valid_sample_interval_ms": 10.06,
+    "average_notification_rate_hz": 24.84,
+    "average_notification_interval_ms": 40.258,
+    "valid_samples_per_notification": 4.0,
+    "max_notification_gap_s": 0.086732,
+    "max_valid_sample_gap_s": 0.086732,
+    "first_valid_sample_elapsed_s": 0.161891,
+    "last_valid_sample_elapsed_s": 65.057257,
+    "first_notification_elapsed_s": 0.161891,
+    "last_notification_elapsed_s": 65.057257,
+    "long_notification_gaps_threshold_s": 1.0,
+    "long_notification_gaps": [],
+    "total_duration_s": 65.080533
+  },
+  "parse_anomalies": [],
+  "disconnects": [],
+  "commands": [
+    {
+      "purpose": "解锁（10 秒内有效）",
+      "hex": "FF AA 69 88 B5",
+      "success": true,
+      "error": null,
+      "monotonic_ns": 751720956872100,
+      "utc_time": "2026-12-17T08:00:09.489093+00:00",
+      "elapsed_s": -0.440974,
+      "before_recording_start": true
+    },
+    {
+      "purpose": "设置回传速率为 100 Hz",
+      "hex": "FF AA 03 09 00",
+      "success": true,
+      "error": null,
+      "monotonic_ns": 751721169621700,
+      "utc_time": "2026-12-17T08:00:09.701822+00:00",
+      "elapsed_s": -0.228225,
+      "before_recording_start": true
+    },
+    {
+      "purpose": "保存配置",
+      "hex": "FF AA 00 00 00",
+      "success": true,
+      "error": null,
+      "monotonic_ns": 751721387128700,
+      "utc_time": "2026-12-17T08:00:09.919331+00:00",
+      "elapsed_s": -0.010718,
+      "before_recording_start": true
+    }
+  ],
+  "notes": [
+    "阶段 1 独立调试工具（真实设备采集）。",
+    "默认不向传感器发送任何配置指令；仅 --set-rate 时发送解锁/设置速率/保存。"
+  ],
+  "time_base_note": "receive_monotonic_ns 来自采集程序所在电脑的 time.monotonic_ns() 同一单调时钟，仅在同一运行环境中可比较，跨程序重启不等价于绝对时间；receive_utc 为对应 UTC 时间，用于追踪真实日期。接收时间不是传感器真实采样时间；同一通知内的多帧拥有相同接收时间。",
+  "rate_note": "有效接收速率按相邻有效样本的接收时间差估算，是电脑端接收时间统计，不是传感器真实采样时刻；协议没有样本序号，无法据此计算精确传输丢包率。"
+}

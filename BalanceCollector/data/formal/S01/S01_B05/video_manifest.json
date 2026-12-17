@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "data_source": "real_device",
+  "is_simulation": false,
+  "block_id": "S01_B05",
+  "recording_order": 7,
+  "subject_id": "S01",
+  "collection_type": "formal",
+  "video_dir": "video",
+  "video_dir_workspace_relative": "formal/S01/S01_B05/video",
+  "video_start_confirmed": true,
+  "video_stop_confirmed": true,
+  "video_enabled": true,
+  "video_settings": {
+    "device": null,
+    "resolution": null,
+    "nominal_fps": null,
+    "source": "not_provided",
+    "note": "以上为人工填写的设备/标称参数，不是实测帧率；不代表视频文件名或导入状态。"
+  },
+  "event_links": {
+    "video_start_cue": {
+      "event_id": "E0002",
+      "monotonic_ns": 757108742706400,
+      "utc_time": "2026-12-17T09:29:57.274904+00:00"
+    },
+    "video_start_confirmed": {
+      "event_id": "E0003",
+      "monotonic_ns": 757118656334800,
+      "utc_time": "2026-12-17T09:30:07.188534+00:00"
+    },
+    "sync_start_cue": {
+      "event_id": "E0004",
+      "monotonic_ns": 757118660886600,
+      "utc_time": "2026-12-17T09:30:07.193084+00:00"
+    },
+    "sync_start_confirmed": {
+      "event_id": "E0005",
+      "monotonic_ns": 757123229822300,
+      "utc_time": "2026-12-17T09:30:11.762025+00:00"
+    },
+    "sync_end_cue": {
+      "event_id": "E0035",
+      "monotonic_ns": 757254476063900,
+      "utc_time": "2026-12-17T09:32:23.008264+00:00"
+    },
+    "sync_end_confirmed": {
+      "event_id": "E0036",
+      "monotonic_ns": 757260274192500,
+      "utc_time": "2026-12-17T09:32:28.806392+00:00"
+    },
+    "video_stop_cue": {
+      "event_id": "E0037",
+      "monotonic_ns": 757260274314800,
+      "utc_time": "2026-12-17T09:32:28.806509+00:00"
+    },
+    "video_stop_confirmed": {
+      "event_id": "E0038",
+      "monotonic_ns": 757262194560600,
+      "utc_time": "2026-12-17T09:32:30.726758+00:00"
+    }
+  },
+  "notes": [
+    "video/ 为预建空目录，不包含占位文件；不记录或检查实际视频文件名、导入状态或文件存在性。",
+    "开始/停止视频提示时间与人工确认时间仅作后续同步参考，不等于视频帧时间戳。"
+  ]
+}

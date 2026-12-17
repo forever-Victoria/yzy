@@ -1,0 +1,6 @@
+trial_id,block_id,trial_index,support_leg,distance_ratio,target_distance_cm,outcomes,operator_note,trial_state,ready_cue_event_id,ready_cue_monotonic_ns,jump_cue_event_id,jump_cue_monotonic_ns,landing_mark_event_id,landing_mark_monotonic_ns,release_cue_event_id,release_cue_monotonic_ns,trial_end_event_id,trial_end_monotonic_ns
+S01_B01_T01,S01_B01,1,L,0.5,42.5,normal_complete,模拟：正常,completed,E0006,3500000000,E0007,5500000000,E0008,6700000000,E0009,11900000000,E0010,12700000000
+S01_B01_T02,S01_B01,2,L,0.5,42.5,off_target;compensatory_step,模拟：补偿落脚且偏离目标,completed,E0012,23200000000,E0013,25200000000,E0014,26400000000,E0015,31600000000,E0016,32400000000
+S01_B01_T03,S01_B01,3,L,0.5,42.5,unknown,未知,completed,E0018,42900000000,E0019,44900000000,E0020,46100000000,E0023,51600000000,E0024,52400000000
+S01_B01_T04,S01_B01,4,L,0.5,42.5,,,completed,E0026,62900000000,E0027,64900000000,,,E0028,71300000000,E0029,72100000000
+S01_B01_T05,S01_B01,5,L,0.5,42.5,normal_complete,模拟：正常,completed,E0031,82600000000,E0032,84600000000,E0033,85800000000,E0034,91000000000,E0035,91800000000

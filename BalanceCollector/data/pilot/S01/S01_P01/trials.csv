@@ -1,0 +1,2 @@
+trial_id,block_id,trial_index,support_leg,distance_ratio,target_distance_cm,outcomes,operator_note,trial_state,ready_cue_event_id,ready_cue_monotonic_ns,jump_cue_event_id,jump_cue_monotonic_ns,landing_mark_event_id,landing_mark_monotonic_ns,release_cue_event_id,release_cue_monotonic_ns,trial_end_event_id,trial_end_monotonic_ns
+S01_P01_T01,S01_P01,1,L,0.5,50.5,compensatory_step,,completed,E0002,755929365280000,E0003,755938486439800,,,E0004,755949080394300,E0005,755957507020500

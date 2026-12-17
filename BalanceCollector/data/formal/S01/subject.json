@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "data_source": "real_device",
+  "is_simulation": false,
+  "subject_id": "S01",
+  "height_cm": 165.0,
+  "left_leg_cm": 101.0,
+  "right_leg_cm": 101.0,
+  "dominant_leg": "right",
+  "footwear": "5cm厚底鞋",
+  "notes": "syl",
+  "updated_utc": "2026-12-17T09:51:21.214202+00:00"
+}

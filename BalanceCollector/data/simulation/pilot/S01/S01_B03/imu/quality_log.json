@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "tool": "BalanceCollector workbench",
+  "software_version": "0.1.0",
+  "session_id": "imu",
+  "mode": "simulated",
+  "data_source": "simulated",
+  "status": "completed",
+  "is_final": true,
+  "stop_note": "本组正常结束，完成 1/1 次",
+  "device": {
+    "name": "SIMULATED_IMU",
+    "address": "SIMULATED",
+    "notify_uuid": "SIMULATED",
+    "write_uuid": null
+  },
+  "rate_configuration": {
+    "configured_rate_hz": 100,
+    "source": "simulated",
+    "note": "模拟模式：数据由程序内部合成，不代表真实传感器配置、采样率或实验数据。"
+  },
+  "start": {
+    "monotonic_ns": 753775274773900,
+    "utc": "2026-12-17T08:34:23.806974+00:00",
+    "elapsed_s": 0.0
+  },
+  "end": {
+    "monotonic_ns": 753818572860000,
+    "utc": "2026-12-17T08:35:07.105057+00:00",
+    "elapsed_s": 43.298086
+  },
+  "duration_s": 43.298086,
+  "counts": {
+    "notifications": 924,
+    "valid_samples": 3696,
+    "register_frames": 0,
+    "parse_anomalies": 0,
+    "notification_bytes": 73920,
+    "sample_rows_written": 3696,
+    "notification_rows_written": 924
+  },
+  "measured": {
+    "average_valid_sample_rate_hz": 85.417,
+    "average_valid_sample_interval_ms": 11.707,
+    "average_notification_rate_hz": 21.337,
+    "average_notification_interval_ms": 46.867,
+    "valid_samples_per_notification": 4.0,
+    "max_notification_gap_s": 0.071144,
+    "max_valid_sample_gap_s": 0.071144,
+    "first_valid_sample_elapsed_s": 0.030668,
+    "last_valid_sample_elapsed_s": 43.288885,
+    "first_notification_elapsed_s": 0.030668,
+    "last_notification_elapsed_s": 43.288885,
+    "long_notification_gaps_threshold_s": 1.0,
+    "long_notification_gaps": [],
+    "total_duration_s": 43.298086
+  },
+  "parse_anomalies": [],
+  "disconnects": [],
+  "interruptions": [],
+  "commands": [],
+  "notes": [
+    "阶段 2 工作台采集（单独组目录）。"
+  ],
+  "time_base_note": "receive_monotonic_ns 来自采集程序所在电脑的 time.monotonic_ns() 同一单调时钟，仅在同一运行环境中可比较，跨程序重启不等价于绝对时间；receive_utc 为对应 UTC 时间，用于追踪真实日期。接收时间不是传感器真实采样时间；同一通知内的多帧拥有相同接收时间。",
+  "rate_note": "有效接收速率按相邻有效样本的接收时间差估算，是电脑端接收时间统计，不是传感器真实采样时刻；协议没有样本序号，无法据此计算精确传输丢包率。"
+}

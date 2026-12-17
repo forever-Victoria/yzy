@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "software_version": "0.1.0",
+  "data_source": "real_device",
+  "is_simulation": false,
+  "subject_id": "S01",
+  "block_id": "S01_B08",
+  "recording_order": 10,
+  "collection_type": "formal",
+  "collection_type_label": "正式实验",
+  "collection_dir": "formal",
+  "support_leg": "R",
+  "leg_length_cm": 101.0,
+  "distance_ratio": 0.5,
+  "calculated_target_distance_cm": 50.5,
+  "actual_set_distance_cm": null,
+  "target_distance_cm": 50.5,
+  "target_distance_source": "calculated",
+  "expected_trials": 5,
+  "completed_trials": 5,
+  "plan_reference": {
+    "subjects": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "support_legs": [
+      "L",
+      "R"
+    ],
+    "distance_ratios": [
+      0.5,
+      0.75,
+      1.0
+    ],
+    "blocks_per_condition": 2,
+    "trials_per_block": 5,
+    "planned_blocks_per_subject": 12,
+    "planned_trials_per_subject": 60,
+    "planned_blocks_total": 48,
+    "planned_trials_total": 240
+  },
+  "actual_condition_order": [
+    {
+      "recording_order": 1,
+      "block_id": "S01_P01",
+      "collection_type": "pilot",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 2,
+      "block_id": "S01_P02",
+      "collection_type": "familiar",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 3,
+      "block_id": "S01_B01",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 4,
+      "block_id": "S01_B02",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 5,
+      "block_id": "S01_B03",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 0.75,
+      "target_distance_cm": 75.75,
+      "status": "completed"
+    },
+    {
+      "recording_order": 6,
+      "block_id": "S01_B04",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 0.75,
+      "target_distance_cm": 75.75,
+      "status": "completed"
+    },
+    {
+      "recording_order": 7,
+      "block_id": "S01_B05",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 101.0,
+      "status": "completed"
+    },
+    {
+      "recording_order": 8,
+      "block_id": "S01_B06",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 101.0,
+      "status": "completed"
+    },
+    {
+      "recording_order": 9,
+      "block_id": "S01_B07",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 10,
+      "block_id": "S01_B08",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 50.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 11,
+      "block_id": "S01_B09",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 0.75,
+      "target_distance_cm": 75.75,
+      "status": "completed"
+    },
+    {
+      "recording_order": 12,
+      "block_id": "S01_B10",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 0.75,
+      "target_distance_cm": 75.75,
+      "status": "completed"
+    },
+    {
+      "recording_order": 13,
+      "block_id": "S01_B11",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 101.0,
+      "status": "completed"
+    },
+    {
+      "recording_order": 14,
+      "block_id": "S01_B12",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 101.0,
+      "status": "completed"
+    }
+  ],
+  "subject_snapshot": {
+    "schema_version": "1.0",
+    "subject_id": "S01",
+    "height_cm": 165.0,
+    "left_leg_cm": 101.0,
+    "right_leg_cm": 101.0,
+    "dominant_leg": "right",
+    "footwear": "5cm厚底鞋",
+    "notes": "syl"
+  },
+  "video_settings": {
+    "device": null,
+    "resolution": null,
+    "nominal_fps": null,
+    "source": "not_provided",
+    "note": "以上为人工填写的设备/标称参数，不是实测帧率；不代表视频文件名或导入状态。"
+  },
+  "video_enabled": true,
+  "imu": {
+    "device": {
+      "name": "WT901BLE67",
+      "address": "DA:78:24:DA:D8:C9",
+      "notify_uuid": "0000ffe4-0000-1000-8000-00805f9a34fb",
+      "write_uuid": null
+    },
+    "configured_rate_hz": null,
+    "rate_configuration": "unchanged_device_default",
+    "wear_orientation_note": "后腰正中，佩戴方向一致",
+    "data_source": "real_device",
+    "mode": "real_ble",
+    "measured": {
+      "valid_samples": 13340,
+      "notifications": 3335,
+      "parse_anomalies": 0,
+      "average_valid_sample_rate_hz": 99.102,
+      "max_notification_gap_s": 0.405093,
+      "long_notification_gaps": 0,
+      "interruptions": 0
+    },
+    "interruption_count": 0
+  },
+  "video_dir": "formal/S01/S01_B08/video",
+  "video_dir_relative_to_block": "video",
+  "imu_dir": "formal/S01/S01_B08/imu",
+  "video_start_confirmed": true,
+  "video_stop_confirmed": true,
+  "status": "completed",
+  "operator_note": "",
+  "notes": [],
+  "technical_anomalies": [],
+  "interruptions": [],
+  "abort_reason": null,
+  "abort_type": null,
+  "created": {
+    "monotonic_ns": 757791380454300,
+    "utc": "2026-12-17T09:41:19.912652+00:00"
+  },
+  "start": {
+    "monotonic_ns": 757796077787300,
+    "utc": "2026-12-17T09:41:24.609988+00:00"
+  },
+  "end": {
+    "monotonic_ns": 757930771876900,
+    "utc": "2026-12-17T09:43:39.304075+00:00",
+    "elapsed_s": 134.6940896
+  },
+  "workflow": {
+    "state": "COMPLETED",
+    "paused": false,
+    "current_trial_index": 5,
+    "trial_events": {
+      "ready": {
+        "event_id": "E0030",
+        "monotonic_ns": 757905935010900,
+        "utc_time": "2026-12-17T09:43:14.467208+00:00"
+      },
+      "jump": {
+        "event_id": "E0031",
+        "monotonic_ns": 757909591041500,
+        "utc_time": "2026-12-17T09:43:18.123240+00:00"
+      },
+      "landing": {
+        "event_id": "E0032",
+        "monotonic_ns": 757912761145600,
+        "utc_time": "2026-12-17T09:43:21.293344+00:00"
+      },
+      "release": {
+        "event_id": "E0033",
+        "monotonic_ns": 757918904861800,
+        "utc_time": "2026-12-17T09:43:27.437059+00:00"
+      }
+    },
+    "rest_start_monotonic_ns": null,
+    "resumed_count": 0,
+    "min_hold_after_landing_s": 5.0,
+    "min_rest_s": 10.0
+  },
+  "event_refs": {
+    "imu_recording_start": {
+      "event_id": "E0001",
+      "monotonic_ns": 757796077828600,
+      "utc_time": "2026-12-17T09:41:24.610023+00:00"
+    },
+    "imu_recording_stop": {
+      "event_id": "E0039",
+      "monotonic_ns": 757930771876900,
+      "utc_time": "2026-12-17T09:43:39.304075+00:00"
+    }
+  }
+}

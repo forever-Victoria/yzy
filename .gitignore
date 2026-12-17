@@ -1,0 +1,9 @@
+# Office 临时锁文件
+~$*
+
+# 项目内部安全备份（不随仓库上传）
+BalanceCollector/backups/
+
+# Python 缓存
+__pycache__/
+*.pyc

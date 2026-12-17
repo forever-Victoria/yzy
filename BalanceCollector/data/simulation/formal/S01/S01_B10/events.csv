@@ -1,0 +1,2 @@
+event_id,block_id,trial_id,event_type,monotonic_ns,utc_time,elapsed_s,note,event_class
+E0001,S01_B10,,abort,754902827248500,2026-12-17T08:53:11.359448+00:00,6.384364,中止：记录者中止本组（安全优先：可直接停止，不要求完成剩余同步动作）,operator

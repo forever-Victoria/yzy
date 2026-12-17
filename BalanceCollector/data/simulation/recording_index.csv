@@ -1,0 +1,14 @@
+recording_order,block_id,subject_id,collection_type,support_leg,distance_ratio,target_distance_cm,video_dir,video_start_confirmed,video_stop_confirmed,status,note,data_source,expected_trials,completed_trials,created_utc,updated_utc,imu_dir
+1,S01_B01,S01,formal,L,0.5,42.5,formal/S01/S01_B01/video,true,true,completed,模拟正式组（5 次）,simulated,5,5,2026-01-01T00:00:00.000000+00:00,2026-01-01T00:01:32.800000+00:00,formal/S01/S01_B01/imu
+2,S01_B02,S01,formal,R,1.0,85.5,formal/S01/S01_B02/video,true,true,completed,模拟单次短片段组,simulated,1,1,2026-01-01T00:01:33.300000+00:00,2026-01-01T00:01:47.000000+00:00,formal/S01/S01_B02/imu
+3,S02_B01,S02,pilot,R,0.75,60.75,pilot/S02/S02_B01/video,true,false,emergency_aborted,模拟预实验组（紧急中止示例）；紧急中止：模拟被试不适，紧急中止（安全优先）,simulated,5,0,2026-01-01T00:01:47.500000+00:00,2026-01-01T00:01:54.200000+00:00,pilot/S02/S02_B01/imu
+4,S01_B03,S01,pilot,L,0.5,40.0,pilot/S01/S01_B03/video,true,true,completed,,simulated,1,1,2026-12-17T08:34:03.397042+00:00,2026-12-17T08:35:07.109586+00:00,pilot/S01/S01_B03/imu
+5,S01_B04,S01,formal,R,0.5,40.0,formal/S01/S01_B04/video,true,true,completed,,simulated,5,5,2026-12-17T08:45:47.601326+00:00,2026-12-17T08:48:54.259948+00:00,formal/S01/S01_B04/imu
+6,S01_B05,S01,formal,R,1.0,80.0,formal/S01/S01_B05/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:51:48.522020+00:00,2026-12-17T08:51:57.394599+00:00,formal/S01/S01_B05/imu
+7,S01_B06,S01,formal,R,1.0,80.0,formal/S01/S01_B06/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:52:03.646519+00:00,2026-12-17T08:52:09.059609+00:00,formal/S01/S01_B06/imu
+8,S01_B07,S01,formal,R,1.0,80.0,formal/S01/S01_B07/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:52:15.326840+00:00,2026-12-17T08:52:20.884941+00:00,formal/S01/S01_B07/imu
+9,S01_B08,S01,formal,R,1.0,80.0,formal/S01/S01_B08/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:52:25.086440+00:00,2026-12-17T08:52:30.233015+00:00,formal/S01/S01_B08/imu
+10,S01_B09,S01,formal,R,1.0,80.0,formal/S01/S01_B09/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:52:33.163058+00:00,2026-12-17T08:52:38.477259+00:00,formal/S01/S01_B09/imu
+11,S01_B10,S01,formal,R,1.0,80.0,formal/S01/S01_B10/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:53:04.975083+00:00,2026-12-17T08:53:11.360592+00:00,formal/S01/S01_B10/imu
+12,S01_B11,S01,formal,R,1.0,80.0,formal/S01/S01_B11/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:53:15.867775+00:00,2026-12-17T08:53:23.069132+00:00,formal/S01/S01_B11/imu
+13,S01_B12,S01,formal,R,1.0,80.0,formal/S01/S01_B12/video,false,false,aborted,中止：记录者中止本组,simulated,5,0,2026-12-17T08:53:31.090071+00:00,2026-12-17T08:53:36.923063+00:00,formal/S01/S01_B12/imu

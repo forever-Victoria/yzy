@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "data_source": "simulated",
+  "is_simulation": true,
+  "subject_id": "S01",
+  "height_cm": 170.0,
+  "left_leg_cm": 80.0,
+  "right_leg_cm": 80.0,
+  "dominant_leg": "unknown",
+  "footwear": "",
+  "notes": "",
+  "updated_utc": "2026-12-17T08:34:03.397042+00:00"
+}

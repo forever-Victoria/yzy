@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "software_version": "0.1.0",
+  "data_source": "simulated",
+  "is_simulation": true,
+  "subject_id": "S01",
+  "block_id": "S01_B05",
+  "recording_order": 6,
+  "collection_type": "formal",
+  "collection_type_label": "正式实验",
+  "collection_dir": "formal",
+  "support_leg": "R",
+  "leg_length_cm": 80.0,
+  "distance_ratio": 1.0,
+  "calculated_target_distance_cm": 80.0,
+  "actual_set_distance_cm": null,
+  "target_distance_cm": 80.0,
+  "target_distance_source": "calculated",
+  "expected_trials": 5,
+  "completed_trials": 0,
+  "plan_reference": {
+    "subjects": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "support_legs": [
+      "L",
+      "R"
+    ],
+    "distance_ratios": [
+      0.5,
+      0.75,
+      1.0
+    ],
+    "blocks_per_condition": 2,
+    "trials_per_block": 5,
+    "planned_blocks_per_subject": 12,
+    "planned_trials_per_subject": 60,
+    "planned_blocks_total": 48,
+    "planned_trials_total": 240
+  },
+  "actual_condition_order": [
+    {
+      "recording_order": 1,
+      "block_id": "S01_B01",
+      "collection_type": "formal",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 42.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 2,
+      "block_id": "S01_B02",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 85.5,
+      "status": "completed"
+    },
+    {
+      "recording_order": 4,
+      "block_id": "S01_B03",
+      "collection_type": "pilot",
+      "support_leg": "L",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 40.0,
+      "status": "completed"
+    },
+    {
+      "recording_order": 5,
+      "block_id": "S01_B04",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 0.5,
+      "target_distance_cm": 40.0,
+      "status": "completed"
+    },
+    {
+      "recording_order": 6,
+      "block_id": "S01_B05",
+      "collection_type": "formal",
+      "support_leg": "R",
+      "distance_ratio": 1.0,
+      "target_distance_cm": 80.0,
+      "status": "aborted"
+    }
+  ],
+  "subject_snapshot": {
+    "schema_version": "1.0",
+    "subject_id": "S01",
+    "height_cm": 170.0,
+    "left_leg_cm": 80.0,
+    "right_leg_cm": 80.0,
+    "dominant_leg": "unknown",
+    "footwear": "",
+    "notes": ""
+  },
+  "video_settings": {
+    "device": null,
+    "resolution": null,
+    "nominal_fps": null,
+    "source": "not_provided",
+    "note": "以上为人工填写的设备/标称参数，不是实测帧率；不代表视频文件名或导入状态。"
+  },
+  "video_enabled": true,
+  "imu": {
+    "device": {
+      "name": "SIMULATED_IMU",
+      "address": "SIMULATED",
+      "notify_uuid": "SIMULATED",
+      "write_uuid": null
+    },
+    "configured_rate_hz": 100,
+    "rate_configuration": "simulated",
+    "wear_orientation_note": "后腰正中，佩戴方向一致",
+    "data_source": "simulated",
+    "mode": "simulated",
+    "measured": null,
+    "interruption_count": 0
+  },
+  "video_dir": "formal/S01/S01_B05/video",
+  "video_dir_relative_to_block": "video",
+  "imu_dir": "formal/S01/S01_B05/imu",
+  "video_start_confirmed": false,
+  "video_stop_confirmed": false,
+  "status": "aborted",
+  "operator_note": "",
+  "notes": [],
+  "technical_anomalies": [],
+  "interruptions": [],
+  "abort_reason": "记录者中止本组",
+  "abort_type": "normal",
+  "created": {
+    "monotonic_ns": 754819989815800,
+    "utc": "2026-12-17T08:51:48.522020+00:00"
+  },
+  "start": null,
+  "end": {
+    "monotonic_ns": 754828860859600,
+    "utc": "2026-12-17T08:51:57.393064+00:00",
+    "elapsed_s": 8.8710438
+  },
+  "workflow": {
+    "state": "ABORTED",
+    "paused": false,
+    "current_trial_index": 0,
+    "trial_events": {
+      "ready": null,
+      "jump": null,
+      "landing": null,
+      "release": null
+    },
+    "rest_start_monotonic_ns": null,
+    "resumed_count": 0,
+    "min_hold_after_landing_s": 5.0,
+    "min_rest_s": 10.0
+  }
+}

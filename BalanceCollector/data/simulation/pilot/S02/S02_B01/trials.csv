@@ -1,0 +1,2 @@
+trial_id,block_id,trial_index,support_leg,distance_ratio,target_distance_cm,outcomes,operator_note,trial_state,ready_cue_event_id,ready_cue_monotonic_ns,jump_cue_event_id,jump_cue_monotonic_ns,landing_mark_event_id,landing_mark_monotonic_ns,release_cue_event_id,release_cue_monotonic_ns,trial_end_event_id,trial_end_monotonic_ns
+S02_B01_T01,S02_B01,1,R,0.75,60.75,,紧急中止时中断：模拟被试不适，紧急中止（安全优先）,interrupted,E0006,111000000000,E0007,113000000000,E0008,114200000000,,,,

@@ -1,0 +1,15 @@
+recording_order,block_id,subject_id,collection_type,support_leg,distance_ratio,target_distance_cm,video_dir,video_start_confirmed,video_stop_confirmed,status,note,data_source,expected_trials,completed_trials,created_utc,updated_utc,imu_dir
+1,S01_P01,S01,pilot,L,0.5,50.5,pilot/S01/S01_P01/video,false,false,completed,未录像（熟悉练习/预实验）,real_device,1,1,2026-12-17T09:10:13.308763+00:00,2026-12-17T09:10:46.047127+00:00,pilot/S01/S01_P01/imu
+2,S01_P02,S01,familiar,L,0.5,50.5,pilot/S01/S01_P02/video,false,false,completed,未录像（熟悉练习/预实验）,real_device,1,1,2026-12-17T09:11:14.242635+00:00,2026-12-17T09:11:44.231533+00:00,pilot/S01/S01_P02/imu
+3,S01_B01,S01,formal,L,0.5,50.5,formal/S01/S01_B01/video,true,true,completed,,real_device,5,5,2026-12-17T09:16:35.047420+00:00,2026-12-17T09:19:12.637230+00:00,formal/S01/S01_B01/imu
+4,S01_B02,S01,formal,L,0.5,50.5,formal/S01/S01_B02/video,true,true,completed,,real_device,5,5,2026-12-17T09:19:30.338262+00:00,2026-12-17T09:22:26.444031+00:00,formal/S01/S01_B02/imu
+5,S01_B03,S01,formal,L,0.75,75.75,formal/S01/S01_B03/video,true,true,completed,,real_device,5,5,2026-12-17T09:22:40.186145+00:00,2026-12-17T09:25:32.930528+00:00,formal/S01/S01_B03/imu
+6,S01_B04,S01,formal,L,0.75,75.75,formal/S01/S01_B04/video,true,true,completed,,real_device,5,5,2026-12-17T09:25:48.462602+00:00,2026-12-17T09:29:13.338706+00:00,formal/S01/S01_B04/imu
+7,S01_B05,S01,formal,L,1.0,101.0,formal/S01/S01_B05/video,true,true,completed,,real_device,5,5,2026-12-17T09:29:26.595108+00:00,2026-12-17T09:32:30.733805+00:00,formal/S01/S01_B05/imu
+8,S01_B06,S01,formal,L,1.0,101.0,formal/S01/S01_B06/video,true,true,completed,,real_device,5,5,2026-12-17T09:32:55.989041+00:00,2026-12-17T09:35:42.448806+00:00,formal/S01/S01_B06/imu
+9,S01_B07,S01,formal,R,0.5,50.5,formal/S01/S01_B07/video,true,true,completed,,real_device,5,5,2026-12-17T09:36:58.246680+00:00,2026-12-17T09:39:29.535245+00:00,formal/S01/S01_B07/imu
+10,S01_B08,S01,formal,R,0.5,50.5,formal/S01/S01_B08/video,true,true,completed,,real_device,5,5,2026-12-17T09:41:19.912652+00:00,2026-12-17T09:43:39.306945+00:00,formal/S01/S01_B08/imu
+11,S01_B09,S01,formal,R,0.75,75.75,formal/S01/S01_B09/video,true,true,completed,,real_device,5,5,2026-12-17T09:43:49.271915+00:00,2026-12-17T09:46:00.985716+00:00,formal/S01/S01_B09/imu
+12,S01_B10,S01,formal,R,0.75,75.75,formal/S01/S01_B10/video,true,true,completed,,real_device,5,5,2026-12-17T09:46:13.305279+00:00,2026-12-17T09:48:48.971841+00:00,formal/S01/S01_B10/imu
+13,S01_B11,S01,formal,R,1.0,101.0,formal/S01/S01_B11/video,true,true,completed,,real_device,5,5,2026-12-17T09:48:56.125366+00:00,2026-12-17T09:51:16.190053+00:00,formal/S01/S01_B11/imu
+14,S01_B12,S01,formal,R,1.0,101.0,formal/S01/S01_B12/video,true,true,completed,,real_device,5,5,2026-12-17T09:51:21.214202+00:00,2026-12-17T09:53:46.788031+00:00,formal/S01/S01_B12/imu

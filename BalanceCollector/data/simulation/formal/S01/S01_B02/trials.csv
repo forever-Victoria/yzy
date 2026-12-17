@@ -1,0 +1,2 @@
+trial_id,block_id,trial_index,support_leg,distance_ratio,target_distance_cm,outcomes,operator_note,trial_state,ready_cue_event_id,ready_cue_monotonic_ns,jump_cue_event_id,jump_cue_monotonic_ns,landing_mark_event_id,landing_mark_monotonic_ns,release_cue_event_id,release_cue_monotonic_ns,trial_end_event_id,trial_end_monotonic_ns
+S01_B02_T01,S01_B02,1,R,1.0,85.5,normal_complete,模拟单次完成,completed,E0006,96800000000,E0007,98800000000,E0008,100000000000,E0009,105200000000,E0010,106000000000

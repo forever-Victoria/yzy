@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "tool": "BalanceCollector workbench",
+  "software_version": "0.1.0",
+  "session_id": "imu",
+  "mode": "real_ble",
+  "data_source": "real_device",
+  "status": "completed",
+  "is_final": true,
+  "stop_note": "本组正常结束，完成 5/5 次",
+  "device": {
+    "name": "WT901BLE67",
+    "address": "DA:78:24:DA:D8:C9",
+    "notify_uuid": "0000ffe4-0000-1000-8000-00805f9a34fb",
+    "write_uuid": null
+  },
+  "rate_configuration": {
+    "configured_rate_hz": null,
+    "source": "unchanged_device_default",
+    "note": "本工具未向设备发送速率设置指令，传感器保持原有配置；按协议默认应为 10Hz，但未读取寄存器确认，以实测接收速率为准。"
+  },
+  "start": {
+    "monotonic_ns": 756911981973400,
+    "utc": "2026-12-17T09:26:40.514179+00:00",
+    "elapsed_s": 0.0
+  },
+  "end": {
+    "monotonic_ns": 757064803950600,
+    "utc": "2026-12-17T09:29:13.336150+00:00",
+    "elapsed_s": 152.821977
+  },
+  "duration_s": 152.821977,
+  "counts": {
+    "notifications": 3793,
+    "valid_samples": 15172,
+    "register_frames": 0,
+    "parse_anomalies": 0,
+    "notification_bytes": 303440,
+    "sample_rows_written": 15172,
+    "notification_rows_written": 3793
+  },
+  "measured": {
+    "average_valid_sample_rate_hz": 99.306,
+    "average_valid_sample_interval_ms": 10.07,
+    "average_notification_rate_hz": 24.822,
+    "average_notification_interval_ms": 40.287,
+    "valid_samples_per_notification": 4.0,
+    "max_notification_gap_s": 0.223864,
+    "max_valid_sample_gap_s": 0.223864,
+    "first_valid_sample_elapsed_s": 0.019935,
+    "last_valid_sample_elapsed_s": 152.789856,
+    "first_notification_elapsed_s": 0.019935,
+    "last_notification_elapsed_s": 152.789856,
+    "long_notification_gaps_threshold_s": 1.0,
+    "long_notification_gaps": [],
+    "total_duration_s": 152.821977
+  },
+  "parse_anomalies": [],
+  "disconnects": [],
+  "interruptions": [],
+  "commands": [],
+  "notes": [
+    "阶段 2 工作台采集（单独组目录）。"
+  ],
+  "time_base_note": "receive_monotonic_ns 来自采集程序所在电脑的 time.monotonic_ns() 同一单调时钟，仅在同一运行环境中可比较，跨程序重启不等价于绝对时间；receive_utc 为对应 UTC 时间，用于追踪真实日期。接收时间不是传感器真实采样时间；同一通知内的多帧拥有相同接收时间。",
+  "rate_note": "有效接收速率按相邻有效样本的接收时间差估算，是电脑端接收时间统计，不是传感器真实采样时刻；协议没有样本序号，无法据此计算精确传输丢包率。"
+}
