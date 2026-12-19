@@ -1,0 +1,70 @@
+{
+  "block_id": "S01_B12",
+  "data_source": "real_device",
+  "imu": {
+    "raw_rows": 14016,
+    "valid_rows": 14016,
+    "unique_receive_times": 3504,
+    "duplicate_receive_times": 10512,
+    "max_receive_gap_s": 0.202653,
+    "gaps_over_0_5_s": 0,
+    "time_note": "聚合的是 BLE 通知接收时刻，非传感器逐帧采样时刻；不跨缺口插值"
+  },
+  "views": {
+    "侧面": {
+      "video": "C:\\Users\\syl\\Documents\\WeChat Files\\运动感知\\大作业\\yzy\\BalanceCollector\\data\\formal\\S01\\S01_B12\\video\\侧面\\S01_B12_侧面.mp4",
+      "fps_nominal": 30.000071684759103,
+      "frames_reported": 4185,
+      "frames_decoded": 4185,
+      "sampled_frames": 698,
+      "pose_detected_frames": 469,
+      "sampling_step": 6,
+      "time_note": "视频时间=解码帧号/标称帧率；可变帧率视频需另行校验",
+      "sync": {
+        "method": "audio_to_video_then_video_to_imu",
+        "imu_intercept_s": 1.8257,
+        "imu_s_per_video_s": 0.999,
+        "reliable": true,
+        "audio": {
+          "reference_s_per_other_s": 1.0,
+          "reference_offset_s": 0.3,
+          "correlation": 0.6331,
+          "second_best_outside_1s": 0.1801,
+          "reliable": true,
+          "method": "audio_envelope_correlation"
+        },
+        "reference_view": "正面",
+        "reference_motion": {
+          "method": "motion_envelope_correlation",
+          "imu_intercept_s": 1.526,
+          "imu_s_per_video_s": 0.999,
+          "correlation": 0.7165,
+          "second_best_outside_1s": 0.5489,
+          "reliable": true,
+          "note": "映射至 BLE 通知接收时间；可靠性阈值仅作自动筛查，需用实验样本验证误差"
+        }
+      }
+    },
+    "正面": {
+      "video": "C:\\Users\\syl\\Documents\\WeChat Files\\运动感知\\大作业\\yzy\\BalanceCollector\\data\\formal\\S01\\S01_B12\\video\\正面\\S01_B12_正面.mp4",
+      "fps_nominal": 30.005984099393043,
+      "frames_reported": 4212,
+      "frames_decoded": 4212,
+      "sampled_frames": 702,
+      "pose_detected_frames": 702,
+      "sampling_step": 6,
+      "time_note": "视频时间=解码帧号/标称帧率；可变帧率视频需另行校验",
+      "sync": {
+        "method": "motion_envelope_correlation",
+        "imu_intercept_s": 1.526,
+        "imu_s_per_video_s": 0.999,
+        "correlation": 0.7165,
+        "second_best_outside_1s": 0.5489,
+        "reliable": true,
+        "note": "映射至 BLE 通知接收时间；可靠性阈值仅作自动筛查，需用实验样本验证误差"
+      }
+    }
+  },
+  "event_note": "events.csv 中 cue/operator_mark 仅供定位；真实起跳/落地/补偿落脚须由视频人工复核",
+  "sync_method_note": "自动同步由动作相关性和双视频音频相关性推断，需评估精度；不使用人工锚点。reliable=false 不输出对齐时间。"
+}

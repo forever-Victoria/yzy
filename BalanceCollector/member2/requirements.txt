@@ -1,0 +1,5 @@
+# Python 3.11 测试版本；ffmpeg 需在 PATH 或使用 --ffmpeg 指定。
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+numpy==1.26.4
+scipy==1.14.1

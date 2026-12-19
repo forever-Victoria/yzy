@@ -1,0 +1,301 @@
+﻿block_id,trial_id,event_type,frame,video_s,confidence,note,view,source
+S01_B01,S01_B01_T01,takeoff,463,15.421862,clear,,正面,manual
+S01_B01,S01_B01_T01,landing,468,15.588405,clear,,正面,manual
+S01_B01,S01_B01_T01,compensatory_step,none,none,none,none,正面,manual
+S01_B01,S01_B01_T01,stable_start,525,17.486993,clear,稳定持续了一秒的起始帧,正面,manual
+S01_B01,S01_B01_T01,release,638,21.250860,clear,,正面,manual
+S01_B01,S01_B01_T02,takeoff,1381,45.999119,clear,,正面,manual
+S01_B01,S01_B01_T02,landing,1387,46.198970,clear,,正面,manual
+S01_B01,S01_B01_T02,compensatory_step,none,none,none,,正面,manual
+S01_B01,S01_B01_T02,stable_start,1445,48.130866,clear,,正面,manual
+S01_B01,S01_B01_T02,release,1552,51.694882,clear,,正面,manual
+S01_B01,S01_B01_T03,takeoff,2174,72.412805,clear,,正面,manual
+S01_B01,S01_B01_T03,landing,2180,72.612657,clear,,正面,manual
+S01_B01,S01_B01_T03,compensatory_step,none,none,none,,正面,manual
+S01_B01,S01_B01_T03,stable_start,2220,73.944999,clear,,正面,manual
+S01_B01,S01_B01_T03,release,2460,81.939053,clear,,正面,manual
+S01_B01,S01_B01_T04,takeoff,3099,103.223221,clear,,正面,manual
+S01_B01,S01_B01_T04,landing,3105,103.423073,clear,,正面,manual
+S01_B01,S01_B01_T04,compensatory_step,none,none,none,,正面,manual
+S01_B01,S01_B01_T04,stable_start,3160,105.255043,clear,,正面,manual
+S01_B01,S01_B01_T04,release,3342,111.317201,clear,,正面,manual
+S01_B01,S01_B01_T05,takeoff,3873,129.004045,clear,,正面,manual
+S01_B01,S01_B01_T05,landing,3878,129.170588,clear,,正面,manual
+S01_B01,S01_B01_T05,compensatory_step,none,none,none,,正面,manual
+S01_B01,S01_B01_T05,stable_start,3920,130.569548,clear,,正面,manual
+S01_B01,S01_B01_T05,release,4100,136.565088,clear,,正面,manual
+S01_B02,S01_B02_T01,takeoff,550,18.326923,auto_0.32,动作强度峰值窗口自动识别,正面,automatic
+S01_B02,S01_B02_T01,landing,570,18.993356,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B02,S01_B02_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B02,S01_B02_T01,stable_start,590,19.659790,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B02,S01_B02_T01,release,820,27.323776,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B02,S01_B02_T02,takeoff,1520,50.648950,auto_0.40,动作强度峰值窗口自动识别,正面,automatic
+S01_B02,S01_B02_T02,landing,1530,50.982167,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B02,S01_B02_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B02,S01_B02_T02,stable_start,1550,51.648601,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B02,S01_B02_T02,release,1740,57.979719,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B02,S01_B02_T03,takeoff,2350,78.305943,auto_0.52,动作强度峰值窗口自动识别,正面,automatic
+S01_B02,S01_B02_T03,landing,2400,79.972027,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B02,S01_B02_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B02,S01_B02_T03,stable_start,2420,80.638460,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B02,S01_B02_T03,release,2630,87.636013,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B02,S01_B02_T04,takeoff,3270,108.961887,auto_0.30,动作强度峰值窗口自动识别,正面,automatic
+S01_B02,S01_B02_T04,landing,3290,109.628320,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B02,S01_B02_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B02,S01_B02_T04,stable_start,3310,110.294754,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B02,S01_B02_T04,release,3570,118.958390,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B02,S01_B02_T05,takeoff,4200,139.951047,auto_0.32,动作强度峰值窗口自动识别,正面,automatic
+S01_B02,S01_B02_T05,landing,4210,140.284264,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B02,S01_B02_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B02,S01_B02_T05,stable_start,4230,140.950697,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B02,S01_B02_T05,release,4420,147.281816,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B03,S01_B03_T01,takeoff,558,18.586960,auto_0.32,动作强度峰值窗口自动识别,正面,automatic
+S01_B03,S01_B03_T01,landing,606,20.185838,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B03,S01_B03_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B03,S01_B03_T01,stable_start,642,21.384997,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B03,S01_B03_T01,release,780,25.981772,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B03,S01_B03_T02,takeoff,1404,46.767190,auto_0.37,动作强度峰值窗口自动识别,正面,automatic
+S01_B03,S01_B03_T02,landing,1428,47.566629,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B03,S01_B03_T02,compensatory_step,1428,47.566629,auto_0.45,trial outcomes 标记补偿落脚；请抽查视频,正面,automatic
+S01_B03,S01_B03_T02,stable_start,1446,48.166208,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B03,S01_B03_T02,release,1650,54.961441,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B03,S01_B03_T03,takeoff,2298,76.546298,auto_0.65,动作强度峰值窗口自动识别,正面,automatic
+S01_B03,S01_B03_T03,landing,2304,76.746158,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B03,S01_B03_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B03,S01_B03_T03,stable_start,2322,77.345737,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B03,S01_B03_T03,release,2538,84.540689,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B03,S01_B03_T04,takeoff,3090,102.927790,auto_0.40,动作强度峰值窗口自动识别,正面,automatic
+S01_B03,S01_B03_T04,landing,3096,103.127649,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B03,S01_B03_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B03,S01_B03_T04,stable_start,3114,103.727229,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B03,S01_B03_T04,release,3420,113.920078,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B03,S01_B03_T05,takeoff,4200,139.901850,auto_0.34,动作强度峰值窗口自动识别,正面,automatic
+S01_B03,S01_B03_T05,landing,4218,140.501429,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B03,S01_B03_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B03,S01_B03_T05,stable_start,4236,141.101009,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B03,S01_B03_T05,release,4422,147.296662,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B04,S01_B04_T01,takeoff,378,12.590599,auto_0.49,动作强度峰值窗口自动识别,正面,automatic
+S01_B04,S01_B04_T01,landing,384,12.790449,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B04,S01_B04_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B04,S01_B04_T01,stable_start,402,13.390002,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B04,S01_B04_T01,release,606,20.184928,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B04,S01_B04_T02,takeoff,1338,44.566722,auto_0.47,动作强度峰值窗口自动识别,正面,automatic
+S01_B04,S01_B04_T02,landing,1350,44.966424,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B04,S01_B04_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B04,S01_B04_T02,stable_start,1368,45.565976,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B04,S01_B04_T02,release,1572,52.360903,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B04,S01_B04_T03,takeoff,2136,71.146875,auto_0.41,动作强度峰值窗口自动识别,正面,automatic
+S01_B04,S01_B04_T03,landing,2142,71.346726,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B04,S01_B04_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B04,S01_B04_T03,stable_start,2160,71.946278,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B04,S01_B04_T03,release,2352,78.341503,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B04,S01_B04_T04,takeoff,2922,97.327326,auto_0.34,动作强度峰值窗口自动识别,正面,automatic
+S01_B04,S01_B04_T04,landing,2934,97.727028,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B04,S01_B04_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B04,S01_B04_T04,stable_start,2952,98.326580,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B04,S01_B04_T04,release,3150,104.921656,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B04,S01_B04_T05,takeoff,3912,130.302704,auto_0.43,动作强度峰值窗口自动识别,正面,automatic
+S01_B04,S01_B04_T05,landing,3924,130.702406,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B04,S01_B04_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B04,S01_B04_T05,stable_start,3942,131.301958,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B04,S01_B04_T05,release,4140,137.897033,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B05,S01_B05_T01,takeoff,324,10.789525,auto_0.29,动作强度峰值窗口自动识别,正面,automatic
+S01_B05,S01_B05_T01,landing,360,11.988361,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B05,S01_B05_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B05,S01_B05_T01,stable_start,426,14.186227,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B05,S01_B05_T01,release,630,20.979632,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B05,S01_B05_T02,takeoff,1356,45.156159,auto_0.58,动作强度峰值窗口自动识别,正面,automatic
+S01_B05,S01_B05_T02,landing,1398,46.554802,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B05,S01_B05_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B05,S01_B05_T02,stable_start,1440,47.953444,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B05,S01_B05_T02,release,1596,53.148400,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B05,S01_B05_T03,takeoff,2190,72.929196,auto_0.40,动作强度峰值窗口自动识别,正面,automatic
+S01_B05,S01_B05_T03,landing,2208,73.528614,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B05,S01_B05_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B05,S01_B05_T03,stable_start,2226,74.128032,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B05,S01_B05_T03,release,2376,79.123182,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B05,S01_B05_T04,takeoff,2958,98.504366,auto_0.34,动作强度峰值窗口自动识别,正面,automatic
+S01_B05,S01_B05_T04,landing,2964,98.704172,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B05,S01_B05_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B05,S01_B05_T04,stable_start,2982,99.303590,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B05,S01_B05_T04,release,3222,107.295830,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B05,S01_B05_T05,takeoff,3822,127.276432,auto_0.57,动作强度峰值窗口自动识别,正面,automatic
+S01_B05,S01_B05_T05,landing,3834,127.676044,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B05,S01_B05_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B05,S01_B05_T05,stable_start,3852,128.275462,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B05,S01_B05_T05,release,4032,134.269642,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B06,S01_B06_T01,takeoff,408,13.592669,auto_0.55,动作强度峰值窗口自动识别,正面,automatic
+S01_B06,S01_B06_T01,landing,414,13.792561,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B06,S01_B06_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B06,S01_B06_T01,stable_start,432,14.392238,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B06,S01_B06_T01,release,606,20.189112,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B06,S01_B06_T02,takeoff,1302,43.376606,auto_0.31,动作强度峰值窗口自动识别,正面,automatic
+S01_B06,S01_B06_T02,landing,1356,45.175636,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B06,S01_B06_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B06,S01_B06_T02,stable_start,1374,45.775313,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B06,S01_B06_T02,release,1566,52.171863,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B06,S01_B06_T03,takeoff,2106,70.162160,auto_0.48,动作强度峰值窗口自动识别,正面,automatic
+S01_B06,S01_B06_T03,landing,2112,70.362053,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B06,S01_B06_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B06,S01_B06_T03,stable_start,2130,70.961729,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B06,S01_B06_T03,release,2358,78.557633,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B06,S01_B06_T04,takeoff,3078,102.544696,auto_1.00,动作强度峰值窗口自动识别,正面,automatic
+S01_B06,S01_B06_T04,landing,3108,103.544157,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B06,S01_B06_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B06,S01_B06_T04,stable_start,3126,104.143834,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B06,S01_B06_T04,release,3384,112.739198,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B06,S01_B06_T05,takeoff,4062,135.327016,auto_0.49,动作强度峰值窗口自动识别,正面,automatic
+S01_B06,S01_B06_T05,landing,4080,135.926693,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B06,S01_B06_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B06,S01_B06_T05,stable_start,4098,136.526369,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B06,S01_B06_T05,release,4392,146.321087,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B07,S01_B07_T01,takeoff,324,10.795527,auto_0.51,动作强度峰值窗口自动识别,正面,automatic
+S01_B07,S01_B07_T01,landing,354,11.795113,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B07,S01_B07_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B07,S01_B07_T01,stable_start,372,12.394864,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B07,S01_B07_T01,release,708,23.590226,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B07,S01_B07_T02,takeoff,1242,41.382853,auto_0.43,动作强度峰值窗口自动识别,正面,automatic
+S01_B07,S01_B07_T02,landing,1290,42.982191,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B07,S01_B07_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B07,S01_B07_T02,stable_start,1308,43.581942,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B07,S01_B07_T02,release,1458,48.579871,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B07,S01_B07_T03,takeoff,2028,67.572002,auto_0.28,动作强度峰值窗口自动识别,正面,automatic
+S01_B07,S01_B07_T03,landing,2040,67.971836,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B07,S01_B07_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B07,S01_B07_T03,stable_start,2058,68.571588,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B07,S01_B07_T03,release,2268,75.568689,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B07,S01_B07_T04,takeoff,2790,92.961482,auto_0.43,动作强度峰值窗口自动识别,正面,automatic
+S01_B07,S01_B07_T04,landing,2796,93.161399,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B07,S01_B07_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B07,S01_B07_T04,stable_start,2814,93.761151,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B07,S01_B07_T04,release,3030,100.958169,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B07,S01_B07_T05,takeoff,3528,117.551293,auto_0.35,动作强度峰值窗口自动识别,正面,automatic
+S01_B07,S01_B07_T05,landing,3534,117.751211,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B07,S01_B07_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B07,S01_B07_T05,stable_start,3552,118.350962,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B07,S01_B07_T05,release,3774,125.747897,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B08,S01_B08_T01,takeoff,312,10.391252,auto_0.29,动作强度峰值窗口自动识别,正面,automatic
+S01_B08,S01_B08_T01,landing,318,10.591084,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B08,S01_B08_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B08,S01_B08_T01,stable_start,336,11.190580,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B08,S01_B08_T01,release,564,18.784187,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B08,S01_B08_T02,takeoff,1062,35.370225,auto_0.34,动作强度峰值窗口自动识别,正面,automatic
+S01_B08,S01_B08_T02,landing,1110,36.968879,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B08,S01_B08_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B08,S01_B08_T02,stable_start,1128,37.568374,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B08,S01_B08_T02,release,1338,44.562487,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B08,S01_B08_T03,takeoff,1914,63.746337,auto_0.27,动作强度峰值窗口自动识别,正面,automatic
+S01_B08,S01_B08_T03,landing,1920,63.946169,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B08,S01_B08_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B08,S01_B08_T03,stable_start,1938,64.545664,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B08,S01_B08_T03,release,2142,71.339945,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B08,S01_B08_T04,takeoff,2670,88.925141,auto_0.32,动作强度峰值窗口自动识别,正面,automatic
+S01_B08,S01_B08_T04,landing,2694,89.724468,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B08,S01_B08_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B08,S01_B08_T04,stable_start,2712,90.323964,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B08,S01_B08_T04,release,2940,97.917571,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B08,S01_B08_T05,takeoff,3390,112.904955,auto_0.49,动作强度峰值窗口自动识别,正面,automatic
+S01_B08,S01_B08_T05,landing,3444,114.703441,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B08,S01_B08_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B08,S01_B08_T05,stable_start,3462,115.302936,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B08,S01_B08_T05,release,3696,123.096375,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B09,S01_B09_T01,takeoff,336,11.195067,auto_0.48,动作强度峰值窗口自动识别,正面,automatic
+S01_B09,S01_B09_T01,landing,342,11.394979,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B09,S01_B09_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B09,S01_B09_T01,stable_start,360,11.994714,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B09,S01_B09_T01,release,570,18.991631,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B09,S01_B09_T02,takeoff,1044,34.784671,auto_0.38,动作强度峰值窗口自动识别,正面,automatic
+S01_B09,S01_B09_T02,landing,1056,35.184495,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B09,S01_B09_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B09,S01_B09_T02,stable_start,1074,35.784231,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B09,S01_B09_T02,release,1320,43.980619,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B09,S01_B09_T03,takeoff,1842,61.372955,auto_0.57,动作强度峰值窗口自动识别,正面,automatic
+S01_B09,S01_B09_T03,landing,1854,61.772779,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B09,S01_B09_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B09,S01_B09_T03,stable_start,1872,62.372514,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B09,S01_B09_T03,release,2040,67.970048,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B09,S01_B09_T04,takeoff,2562,85.362383,auto_0.40,动作强度峰值窗口自动识别,正面,automatic
+S01_B09,S01_B09_T04,landing,2568,85.562295,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B09,S01_B09_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B09,S01_B09_T04,stable_start,2586,86.162031,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B09,S01_B09_T04,release,2856,95.158067,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B09,S01_B09_T05,takeoff,3384,112.750314,auto_0.35,动作强度峰值窗口自动识别,正面,automatic
+S01_B09,S01_B09_T05,landing,3426,114.149698,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B09,S01_B09_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B09,S01_B09_T05,stable_start,3444,114.749433,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B09,S01_B09_T05,release,3576,119.147495,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B10,S01_B10_T01,takeoff,348,11.597147,auto_0.39,动作强度峰值窗口自动识别,正面,automatic
+S01_B10,S01_B10_T01,landing,360,11.997048,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B10,S01_B10_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B10,S01_B10_T01,stable_start,378,12.596901,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B10,S01_B10_T01,release,588,19.595179,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B10,S01_B10_T02,takeoff,1080,35.991145,auto_0.37,动作强度峰值窗口自动识别,正面,automatic
+S01_B10,S01_B10_T02,landing,1086,36.191095,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B10,S01_B10_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B10,S01_B10_T02,stable_start,1104,36.790948,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B10,S01_B10_T02,release,1356,45.188882,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B10,S01_B10_T03,takeoff,1902,63.384405,auto_0.39,动作强度峰值窗口自动识别,正面,automatic
+S01_B10,S01_B10_T03,landing,1944,64.784060,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B10,S01_B10_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B10,S01_B10_T03,stable_start,1962,65.383913,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B10,S01_B10_T03,release,2160,71.982289,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B10,S01_B10_T04,takeoff,2676,89.178058,auto_0.40,动作强度峰值窗口自动识别,正面,automatic
+S01_B10,S01_B10_T04,landing,2688,89.577960,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B10,S01_B10_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B10,S01_B10_T04,stable_start,2706,90.177812,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B10,S01_B10_T04,release,2994,99.775451,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B10,S01_B10_T05,takeoff,3588,119.570580,auto_0.29,动作强度峰值窗口自动识别,正面,automatic
+S01_B10,S01_B10_T05,landing,3612,120.370384,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B10,S01_B10_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B10,S01_B10_T05,stable_start,3630,120.970236,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B10,S01_B10_T05,release,3822,127.368662,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B11,S01_B11_T01,takeoff,384,12.794586,auto_0.36,动作强度峰值窗口自动识别,正面,automatic
+S01_B11,S01_B11_T01,landing,402,13.394332,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B11,S01_B11_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B11,S01_B11_T01,stable_start,420,13.994078,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B11,S01_B11_T01,release,618,20.591286,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B11,S01_B11_T02,takeoff,1116,37.184264,auto_0.38,动作强度峰值窗口自动识别,正面,automatic
+S01_B11,S01_B11_T02,landing,1164,38.783588,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B11,S01_B11_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B11,S01_B11_T02,stable_start,1182,39.383334,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B11,S01_B11_T02,release,1356,45.180880,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B11,S01_B11_T03,takeoff,1938,64.572674,auto_0.33,动作强度峰值窗口自动识别,正面,automatic
+S01_B11,S01_B11_T03,landing,1956,65.172420,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B11,S01_B11_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B11,S01_B11_T03,stable_start,1974,65.772167,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B11,S01_B11_T03,release,2172,72.369375,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B11,S01_B11_T04,takeoff,2772,92.360915,auto_0.57,动作强度峰值窗口自动识别,正面,automatic
+S01_B11,S01_B11_T04,landing,2814,93.760323,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B11,S01_B11_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B11,S01_B11_T04,stable_start,2832,94.360069,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B11,S01_B11_T04,release,3006,100.157616,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B11,S01_B11_T05,takeoff,3510,116.950509,auto_0.41,动作强度峰值窗口自动识别,正面,automatic
+S01_B11,S01_B11_T05,landing,3546,118.150002,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B11,S01_B11_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B11,S01_B11_T05,stable_start,3564,118.749748,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B11,S01_B11_T05,release,3768,125.546871,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B12,S01_B12_T01,takeoff,360,11.997607,auto_0.50,动作强度峰值窗口自动识别,正面,automatic
+S01_B12,S01_B12_T01,landing,366,12.197567,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B12,S01_B12_T01,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B12,S01_B12_T01,stable_start,384,12.797447,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B12,S01_B12_T01,release,594,19.796051,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B12,S01_B12_T02,takeoff,1200,39.992023,auto_0.35,动作强度峰值窗口自动识别,正面,automatic
+S01_B12,S01_B12_T02,landing,1248,41.591704,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B12,S01_B12_T02,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B12,S01_B12_T02,stable_start,1266,42.191584,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B12,S01_B12_T02,release,1422,47.390547,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B12,S01_B12_T03,takeoff,2070,68.986239,auto_0.35,动作强度峰值窗口自动识别,正面,automatic
+S01_B12,S01_B12_T03,landing,2076,69.186199,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B12,S01_B12_T03,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B12,S01_B12_T03,stable_start,2094,69.786080,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B12,S01_B12_T03,release,2286,76.184803,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B12,S01_B12_T04,takeoff,2808,93.581333,auto_0.38,动作强度峰值窗口自动识别,正面,automatic
+S01_B12,S01_B12_T04,landing,2844,94.781094,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B12,S01_B12_T04,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B12,S01_B12_T04,stable_start,2862,95.380974,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B12,S01_B12_T04,release,3138,104.579140,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
+S01_B12,S01_B12_T05,takeoff,3660,121.975670,auto_0.52,动作强度峰值窗口自动识别,正面,automatic
+S01_B12,S01_B12_T05,landing,3690,122.975470,auto_0.75,髋部向下回落转折自动识别,正面,automatic
+S01_B12,S01_B12_T05,compensatory_step,none,none,auto_1.00,未在 trials outcomes 中标记补偿落脚,正面,automatic
+S01_B12,S01_B12_T05,stable_start,3708,123.575350,auto_0.70,连续低运动约 1 秒的起点,正面,automatic
+S01_B12,S01_B12_T05,release,3894,129.774114,auto_0.55,release cue 后按 B01 反应延迟估计；建议抽查,正面,automatic
