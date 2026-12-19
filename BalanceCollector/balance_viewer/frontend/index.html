@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>动态平衡评估系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◎</span>
+      <div>
+        <h1>动态平衡评估系统</h1>
+        <p class="sub">视觉 · IMU 融合 · 单腿跳跃落地任务</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="conn-status" class="pill">后端已连接</span>
+      <span id="data-root" class="muted"></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 实验列表 -->
+    <section id="view-list" class="view">
+      <div class="section-head">
+        <h2>实验记录</h2>
+        <input id="filter" type="search" placeholder="按被试或组号筛选，如 S01_B01">
+      </div>
+      <div class="legend">
+        <span class="tag ok">有数据</span>
+        <span class="tag miss">缺失</span>
+        <span class="muted">IMU 时间为蓝牙通知接收时间，非传感器精确采样时间。</span>
+      </div>
+      <div id="block-list" class="cards"></div>
+    </section>
+
+    <!-- 单组详情 -->
+    <section id="view-detail" class="view hidden">
+      <button id="back" class="ghost">← 返回列表</button>
+      <div class="section-head">
+        <h2 id="detail-title">S01_B01</h2>
+        <div id="detail-tags" class="tags"></div>
+      </div>
+
+      <nav class="tabs" id="tabs">
+        <button data-tab="overview" class="active">概览</button>
+        <button data-tab="imu">运动信号</button>
+        <button data-tab="pose">人体姿态</button>
+        <button data-tab="events">事件</button>
+        <button data-tab="balance">平衡评价</button>
+        <button data-tab="playback">回放 / 实时</button>
+      </nav>
+
+      <div id="tab-overview" class="tab"></div>
+      <div id="tab-imu" class="tab hidden">
+        <div class="toolbar">
+          <label>通道
+            <select id="imu-channel"></select>
+          </label>
+          <label>显示
+            <select id="imu-mode">
+              <option value="full">整段</option>
+              <option value="stable">仅落地恢复段</option>
+            </select>
+          </label>
+          <span class="muted" id="imu-info"></span>
+        </div>
+        <canvas id="imu-chart" class="chart"></canvas>
+        <p class="muted hint">鼠标滚轮缩放、拖动平移、双击复位。竖线为事件（起跳/落地/稳定/释放）。</p>
+      </div>
+      <div id="tab-pose" class="tab hidden">
+        <div class="toolbar">
+          <label>视角
+            <select id="pose-view">
+              <option>正面</option>
+              <option>侧面</option>
+            </select>
+          </label>
+          <label>视频
+            <select id="pose-video"></select>
+          </label>
+          <label>帧 <input id="pose-frame" type="range" min="0" max="100" value="0"></label>
+          <span id="pose-frame-label" class="muted"></span>
+        </div>
+        <div class="pose-wrap">
+          <div class="pose-left">
+            <video id="pose-video-el" controls preload="metadata" width="480"></video>
+            <canvas id="pose-canvas" width="640" height="480"></canvas>
+          </div>
+          <div id="pose-metrics" class="pose-metrics"></div>
+        </div>
+      </div>
+      <div id="tab-events" class="tab hidden"></div>
+      <div id="tab-balance" class="tab hidden">
+        <div class="toolbar">
+          <label>预警阈值 (稳健 z) <input id="z-threshold" type="number" min="1" max="10" step="0.5" value="3"></label>
+          <button id="recompute" class="primary">重新计算</button>
+          <a id="export-csv" class="ghost link" href="#">导出指标 CSV</a>
+        </div>
+        <div id="balance-summary" class="summary-grid"></div>
+        <div id="balance-radar-wrap"><canvas id="balance-radar" width="360" height="360"></canvas></div>
+        <div id="balance-trials"></div>
+      </div>
+      <div id="tab-playback" class="tab hidden">
+        <div class="toolbar">
+          <label>模式
+            <select id="play-mode">
+              <option value="replay">回放（已保存数据）</option>
+              <option value="live">实时（等待采集端推送）</option>
+            </select>
+          </label>
+          <label>速度
+            <select id="play-speed">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="4">4×</option>
+            </select>
+          </label>
+          <button id="play-toggle" class="primary">播放</button>
+          <span id="play-status" class="muted"></span>
+        </div>
+        <canvas id="play-chart" class="chart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer muted">
+    数据来源：成员一原始采集 · 成员二姿态/同步 · 成员三评价指标（本软件自动计算）· 本界面为可视化与系统集成
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
