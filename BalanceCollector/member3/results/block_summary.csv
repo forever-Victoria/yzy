@@ -1,0 +1,13 @@
+﻿block_id,trials_total,trials_valid,mean_time_to_stable_s,mean_stable_gyro_rms,mean_gyro_peak,alarms,mean_lead_time_s,compensatory_step_trials,sync_reliable,pose_detection_rate,max_imu_gap_s,event_source,threshold,recovery_s,pre_event_margin_s
+S01_B01,5,5,1.68,6.503,102.28,5,,0,True,0.646,0.405912,['manual'],3.0,1.5,0.1
+S01_B02,5,5,0.665,6.815,27.28,1,,0,True,0.647,0.269895,['automatic'],3.0,1.5,0.1
+S01_B03,5,5,0.719,12.748,68.09,0,,1,True,0.63,0.314942,['automatic'],3.0,1.5,0.1
+S01_B04,5,5,0.6,13.662,74.53,0,,0,True,0.589,0.223864,['automatic'],3.0,1.5,0.1
+S01_B05,5,5,1.078,37.398,76.15,1,,0,True,0.596,0.395343,['automatic'],3.0,1.5,0.1
+S01_B06,5,5,0.599,22.231,59.83,0,,0,True,0.533,0.822779,['automatic'],3.0,1.5,0.1
+S01_B07,5,5,0.6,16.614,58.09,2,,0,True,0.533,0.383164,['automatic'],3.0,1.5,0.1
+S01_B08,5,5,0.6,10.789,64.7,2,,0,True,0.529,0.405093,['automatic'],3.0,1.5,0.1
+S01_B09,5,5,0.599,14.675,77.52,0,,0,True,0.684,0.248771,['automatic'],3.0,1.5,0.1
+S01_B10,5,5,0.6,14.95,60.74,1,,0,True,0.593,0.271464,['automatic'],3.0,1.5,0.1
+S01_B11,5,5,0.599,24.247,54.48,0,,0,True,0.646,0.404747,['automatic'],3.0,1.5,0.1
+S01_B12,5,5,0.6,48.248,79.7,1,,0,True,0.672,0.202653,['automatic'],3.0,1.5,0.1
