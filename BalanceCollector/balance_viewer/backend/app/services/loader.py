@@ -33,6 +33,7 @@ class DataStore:
         self.root = Path(root)
         self.member2 = self.root / "member2"
         self.formal = self.root / "data" / "formal"
+        self.member3 = self.root / "member3" / "results"
 
     # ---------- 索引 ----------
     def _source_blocks(self) -> dict[str, Path]:
@@ -78,6 +79,7 @@ class DataStore:
                     "imu_processed": bool(result and (result / "imu_processed.csv").exists()),
                     "quality": bool(result and (result / "quality.json").exists()),
                     "manual_events": (self.member2 / "manual_events_all.csv").exists(),
+                    "member3": (self.member3 / "combined_modalities.csv").exists(),
                 },
                 metadata=metadata,
             )
@@ -128,3 +130,44 @@ class DataStore:
         if not d:
             return None
         return read_json(d / "metadata.json")
+
+    # ---------- 成员三分析结果（只读） ----------
+    MEMBER3_FILES = {
+        "per_trial_metrics": "per_trial_metrics.csv",
+        "block_summary": "block_summary.csv",
+        "visual_metrics": "visual_metrics.csv",
+        "combined_modalities": "combined_modalities.csv",
+        "condition_summary": "condition_summary.csv",
+        "modality_scores": "modality_scores.csv",
+        "modality_comparison": "modality_comparison.csv",
+    }
+
+    def member3_available(self) -> dict[str, bool]:
+        return {k: (self.member3 / f).exists() for k, f in self.MEMBER3_FILES.items()}
+
+    def member3_table(self, name: str) -> list[dict]:
+        """按名称读取成员三结果表；缺失时抛 FileNotFound。"""
+        fname = self.MEMBER3_FILES.get(name)
+        if not fname:
+            raise FileNotFoundError(f"未知的成员三结果表：{name}")
+        return read_csv(self.member3 / fname)
+
+    def member3_block_rows(self, block_id: str) -> dict[str, list[dict]]:
+        """从成员三结果中筛出该组的行（按 block_id 列匹配）。"""
+        out: dict[str, list[dict]] = {}
+        for name in ("per_trial_metrics", "visual_metrics", "combined_modalities", "modality_scores"):
+            try:
+                rows = self.member3_table(name)
+            except FileNotFoundError:
+                continue
+            out[name] = [r for r in rows if r.get("block_id") == block_id]
+        return out
+
+    def member3_notes(self) -> dict[str, str]:
+        out = {}
+        for key, fname in (("analysis", "analysis_notes.md"),
+                           ("modality", "modality_comparison_notes.md")):
+            p = self.member3 / fname
+            if p.exists():
+                out[key] = p.read_text(encoding="utf-8")
+        return out

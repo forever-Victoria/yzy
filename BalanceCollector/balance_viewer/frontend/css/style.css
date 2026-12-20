@@ -99,3 +99,11 @@ td.num { font-variant-numeric: tabular-nums; text-align: right; }
   border: 1px solid rgba(255, 180, 84, .4); background: rgba(255, 180, 84, .08);
   color: var(--warn); border-radius: 10px; padding: 10px 14px; font-size: 13px; margin-bottom: 14px;
 }
+
+/* 模态对比（成员三结果） */
+.mod-row { display: grid; grid-template-columns: 130px 1fr 70px; align-items: center; gap: 12px; margin: 8px 0; font-size: 13px; }
+.mod-label { color: var(--muted); }
+.mod-track { position: relative; height: 12px; background: rgba(139, 151, 171, .12); border-radius: 6px; overflow: hidden; }
+.mod-zero { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--line); }
+.mod-bar { position: absolute; top: 0; bottom: 0; width: var(--w); background: var(--c); border-radius: 6px; }
+.mod-value { text-align: right; font-variant-numeric: tabular-nums; }

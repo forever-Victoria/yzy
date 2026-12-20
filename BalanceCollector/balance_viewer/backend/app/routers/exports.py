@@ -11,15 +11,18 @@ from ..services.metrics import block_metrics
 
 router = APIRouter(tags=["exports"])
 
-TRIAL_FIELDS = ["trial_id", "landing_imu_s", "stable_imu_s", "time_to_stable_s", "gyro_peak_deg_s",
+TRIAL_FIELDS = ["trial_id", "compensatory_step_label", "landing_imu_s", "stable_imu_s",
+                "compensatory_step_imu_s", "time_to_stable_s", "gyro_peak_deg_s",
                 "gyro_auc_deg", "acc_max_dev_g", "stable_gyro_rms", "stable_roll_range",
-                "stable_pitch_range", "alarm_imu_s", "lead_time_s", "alarm_before_landing", "error"]
+                "stable_pitch_range", "alarm_imu_s", "lead_time_s", "alarm_before_stable_s",
+                "max_z_recovery", "outcome", "error"]
 
 
 @router.get("/blocks/{block_id}/metrics.csv")
-def metrics_csv(block_id: str, request: Request, threshold: float = 3.0):
+def metrics_csv(block_id: str, request: Request, threshold: float = 3.0,
+                recovery_s: float = 1.5, pre_event_margin_s: float = 0.1):
     store = request.app.state.store
-    result = block_metrics(store, block_id, threshold)
+    result = block_metrics(store, block_id, threshold, recovery_s, pre_event_margin_s)
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=TRIAL_FIELDS, extrasaction="ignore")
     w.writeheader()

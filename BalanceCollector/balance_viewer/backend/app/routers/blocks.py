@@ -35,6 +35,7 @@ def block_detail(block_id: str, request: Request):
         "trials": store.trials(block_id),
         "source_events": store.source_events(block_id),
         "member2_events": store.block_events(block_id),
+        "member3": store.member3_block_rows(block_id),
     }
 
 

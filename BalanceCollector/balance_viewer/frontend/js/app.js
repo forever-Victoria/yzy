@@ -42,7 +42,7 @@ function renderBlocks() {
     card.className = 'card';
     const tags = [
       ['IMU 原始', av.imu_raw], ['视频', av.video], ['姿态', av.pose_front],
-      ['IMU 预处理', av.imu_processed], ['事件表', av.manual_events],
+      ['IMU 预处理', av.imu_processed], ['事件表', av.manual_events], ['成员三结果', av.member3],
     ].map(([name, ok]) => `<span class="tag ${ok ? 'ok' : 'miss'}">${name}</span>`).join('');
     card.innerHTML = `
       <h3>${b.block_id}</h3>
@@ -88,6 +88,7 @@ function switchTab(name) {
   if (name === 'pose') renderPose();
   if (name === 'events') renderEvents();
   if (name === 'balance') renderBalance();
+  if (name === 'modality') renderModality();
   if (name === 'playback') renderPlayback();
 }
 
@@ -298,14 +299,16 @@ function renderEvents() {
 async function renderBalance() {
   const id = state.current;
   const threshold = parseFloat($('#z-threshold').value) || 3;
+  const recovery = parseFloat($('#recovery-s').value) || 1.5;
+  const margin = $('#pre-margin').value === '' ? 0.1 : parseFloat($('#pre-margin').value);
   try {
-    state.metrics = await API.metrics(id, threshold);
+    state.metrics = await API.metrics(id, threshold, recovery, margin);
   } catch (err) {
     $('#balance-summary').innerHTML = `<div class="warn-box">无法计算指标：${err.message}</div>`;
     return;
   }
   const s = state.metrics.summary;
-  $('#export-csv').href = `/api/blocks/${id}/metrics.csv?threshold=${threshold}`;
+  $('#export-csv').href = `/api/blocks/${id}/metrics.csv?threshold=${threshold}&recovery_s=${recovery}&pre_event_margin_s=${margin}`;
   const stat = (label, value, unit = '') =>
     `<div class="stat"><div class="label">${label}</div><div class="value">${value ?? '—'}<span class="unit"> ${unit}</span></div></div>`;
   $('#balance-summary').innerHTML = [
@@ -314,7 +317,7 @@ async function renderBalance() {
     stat('稳定期角速度 RMS', s.mean_stable_gyro_rms, '°/s'),
     stat('落地角速度峰值', s.mean_gyro_peak, '°/s'),
     stat('落地后预警次数', s.alarms),
-    stat('平均预警延迟', s.mean_lead_time_s, 's'),
+    stat('平均预警提前量', s.mean_lead_time_s, 's'),
     stat('补偿落脚试次', s.compensatory_step_trials),
   ].join('');
 
@@ -325,22 +328,24 @@ async function renderBalance() {
     <div class="panel" style="overflow:auto">
     <table><thead><tr>
       <th>试次</th><th>达稳时间 (s)</th><th>稳定期 RMS</th><th>落地峰值</th>
-      <th>加速度最大偏差</th><th>预警时刻 (s)</th><th>预警延迟 (s)</th><th>结果</th>
+      <th>加速度最大偏差</th><th>预警时刻 (s)</th><th>提前量 (s)</th><th>补偿落脚</th><th>结果</th>
     </tr></thead><tbody>
-    ${rows.map((r) => r.error ? `<tr><td>${r.trial_id}</td><td colspan="7" class="muted">${r.error}</td></tr>`
+    ${rows.map((r) => r.error ? `<tr><td>${r.trial_id}</td><td colspan="8" class="muted">${r.error}</td></tr>`
       : `<tr>
         <td>${r.trial_id}</td>
         <td class="num">${r.time_to_stable_s}</td>
         <td class="num">${r.stable_gyro_rms}</td>
-        <td class="num">${r.gyro_peak_deg_s}</td>
-        <td class="num">${r.acc_max_dev_g}</td>
+        <td class="num">${r.gyro_peak_deg_s ?? '—'}</td>
+        <td class="num">${r.acc_max_dev_g ?? '—'}</td>
         <td class="num">${r.alarm_imu_s ?? '无预警'}</td>
         <td class="num">${r.lead_time_s ?? '—'}</td>
+        <td class="num">${r.compensatory_step_imu_s ?? (r.compensatory_step_label === false ? '未发生' : '未标注')}</td>
         <td class="muted">${r.outcome || ''}</td>
       </tr>`).join('')}
     </tbody></table></div>
-    <p class="muted">预警规则：以起跳前安静站立为基线，落地 0.3 s 后开始检测，平滑角速度的稳健 z 分数 ≥ 阈值即报警；
-    预警延迟为报警时刻与落地时刻之差。结果列把预警与事件表的补偿落脚标签对照。仅作课程演示，不代表临床跌倒风险。</p>`;
+    <p class="muted">预警规则（成员三定稿）：以起跳前安静站立 [-1.5, -0.3] s 为基线，0.25 s 因果滑动平均角速度的稳健 z 分数 ≥ 阈值即报警；
+    检测从落地后 0.3 s 开始。发生补偿落脚的试次只检测到落脚前「预留间隔」时刻，提前量 = 补偿落脚时刻 − 预警时刻；
+    未发生的试次在恢复窗口内检测，有预警即误报。仅作课程演示，不代表临床跌倒风险。</p>`;
 }
 
 function drawRadar(s) {
@@ -390,6 +395,103 @@ function drawRadar(s) {
   ctx.strokeStyle = '#4fd1a1';
   ctx.fill();
   ctx.stroke();
+}
+
+/* ---------------- 模态对比（成员三结果） ---------------- */
+const MODALITY_METHODS = [
+  ['imu_instability_z', '仅 IMU', '#58a6ff'],
+  ['vision_instability_z', '仅视觉', '#ffb454'],
+  ['fusion_instability_z', 'IMU+视觉融合', '#4fd1a1'],
+];
+
+async function renderModality() {
+  const box = $('#modality-body');
+  let data;
+  try {
+    data = await API.member3(state.current);
+  } catch (err) {
+    box.innerHTML = `<div class="warn-box">该组没有成员三结果：${err.message}</div>`;
+    return;
+  }
+  const scores = data.modality_scores || [];
+  const combined = data.combined_modalities || [];
+  const perTrial = data.per_trial_metrics || [];
+  const visual = data.visual_metrics || [];
+
+  const num = (v) => (v === '' || v == null ? null : parseFloat(v));
+  const mean = (arr) => {
+    const xs = arr.filter((x) => x != null && isFinite(x));
+    return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+  };
+  const fmt = (x, d = 2) => (x == null ? '—' : x.toFixed(d));
+
+  // 1) 该组三种模态的平均不稳定 z 分数
+  const avg = MODALITY_METHODS.map(([key, label, color]) => ({
+    label, color, value: mean(scores.map((r) => num(r[key]))),
+  })).map((m) => ({ ...m, value: m.value == null ? null : +m.value.toFixed(3) }));
+  const maxAbs = Math.max(0.3, ...avg.map((m) => Math.abs(m.value ?? 0)));
+  const bars = avg.map((m) => {
+    const v = m.value ?? 0;
+    const w = Math.abs(v) / maxAbs * 50;
+    return `<div class="mod-row">
+      <span class="mod-label">${m.label}</span>
+      <div class="mod-track"><div class="mod-zero"></div>
+        <div class="mod-bar" style="--w:${w}%;--c:${m.color};${v >= 0 ? 'left:50%' : 'right:50%'}"></div>
+      </div>
+      <span class="mod-value">${fmt(m.value, 3)}</span>
+    </div>`;
+  }).join('');
+
+  // 2) 逐试次表格：IMU / 视觉 / 融合 + 标签 + 结果
+  const scoreByTrial = Object.fromEntries(scores.map((r) => [r.trial_id, r]));
+  const trialRows = perTrial.map((r) => {
+    const sc = scoreByTrial[r.trial_id] || {};
+    return `<tr>
+      <td>${r.trial_id}</td>
+      <td>${r.event_source === 'manual' ? '<span class="flag">人工</span>' : '自动'}</td>
+      <td class="num">${r.compensatory_step_label === 'True' ? '<b>发生</b>' : r.compensatory_step_label === 'False' ? '未发生' : '未标注'}</td>
+      <td class="num">${fmt(num(r.time_to_stable_s))}</td>
+      <td class="num">${fmt(num(r.stable_gyro_rms))}</td>
+      <td class="num">${fmt(num(sc.imu_instability_z))}</td>
+      <td class="num">${fmt(num(sc.vision_instability_z))}</td>
+      <td class="num">${fmt(num(sc.fusion_instability_z))}</td>
+      <td class="muted">${r.outcome || '—'}</td>
+    </tr>`;
+  }).join('');
+
+  // 3) 视觉特征均值
+  const visKeys = [
+    ['hip_path_norm', '髋部路径 (归一化)'],
+    ['trunk_range_dynamic_deg', '动态躯干角度范围 (°)'],
+    ['trunk_range_stable_deg', '稳定期躯干角度范围 (°)'],
+    ['pose_detection_rate_trial', '姿态识别率'],
+  ];
+  const visStats = visKeys.map(([k, label]) => {
+    const v = mean(visual.map((r) => num(r[k])));
+    return `<div class="stat"><div class="label">${label}</div><div class="value">${fmt(v, k.includes('rate') ? 2 : 3)}</div></div>`;
+  }).join('');
+
+  const notes = [];
+  if (scores.some((r) => r.compensatory_step_label === 'True')) {
+    notes.push('本组含补偿落脚正例，提前量可参考「平衡评价」页的逐试次结果。');
+  } else {
+    notes.push('本组没有补偿落脚正例，不能评估预测命中率，只能做描述性比较。');
+  }
+
+  box.innerHTML = `
+    <div class="warn-box">成员三结果：${notes.join(' ')}
+      模态分数是本样本内标准化后的描述性分数，不代表临床风险或已验证的预测概率。</div>
+    <div class="panel"><h3>本组三种模态的平均不稳定特征（z，越高越不稳定）</h3>${bars}</div>
+    <div class="panel"><h3>视觉特征均值（正面视角）</h3><div class="summary-grid">${visStats}</div></div>
+    <div class="panel" style="overflow:auto">
+      <h3>逐试次对照</h3>
+      <table><thead><tr>
+        <th>试次</th><th>事件来源</th><th>补偿落脚</th><th>达稳时间 (s)</th><th>稳定期 RMS</th>
+        <th>IMU z</th><th>视觉 z</th><th>融合 z</th><th>预警结果</th>
+      </tr></thead><tbody>${trialRows || '<tr><td colspan="9" class="muted">无数据</td></tr>'}</tbody></table>
+    </div>
+    <p class="muted">数据来源：member3/results（modality_scores.csv、per_trial_metrics.csv、visual_metrics.csv）。
+    融合分数为 IMU 与视觉 z 分数的平均；60 个试次仅有 1 个补偿落脚正例，结果只适用于 S01 个案。</p>`;
 }
 
 /* ---------------- 回放 / 实时 ---------------- */

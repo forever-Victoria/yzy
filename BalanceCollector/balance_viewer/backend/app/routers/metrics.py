@@ -10,10 +10,11 @@ router = APIRouter(tags=["metrics"])
 
 @router.get("/blocks/{block_id}/metrics")
 def metrics(block_id: str, request: Request, threshold: float = Query(3.0, gt=0, le=10),
-            recovery_s: float = Query(1.5, gt=0, le=5)):
+            recovery_s: float = Query(1.5, gt=0, le=5),
+            pre_event_margin_s: float = Query(0.1, ge=0, le=2)):
     store = request.app.state.store
     try:
-        return block_metrics(store, block_id, threshold, recovery_s)
+        return block_metrics(store, block_id, threshold, recovery_s, pre_event_margin_s)
     except FileNotFoundError as e:
         raise HTTPException(404, f"缺少数据文件：{e}") from None
 

@@ -50,6 +50,7 @@
         <button data-tab="pose">人体姿态</button>
         <button data-tab="events">事件</button>
         <button data-tab="balance">平衡评价</button>
+        <button data-tab="modality">模态对比</button>
         <button data-tab="playback">回放 / 实时</button>
       </nav>
 
@@ -96,12 +97,17 @@
       <div id="tab-balance" class="tab hidden">
         <div class="toolbar">
           <label>预警阈值 (稳健 z) <input id="z-threshold" type="number" min="1" max="10" step="0.5" value="3"></label>
+          <label>恢复窗口 (s) <input id="recovery-s" type="number" min="0.5" max="5" step="0.5" value="1.5"></label>
+          <label>预留间隔 (s) <input id="pre-margin" type="number" min="0" max="2" step="0.05" value="0.1"></label>
           <button id="recompute" class="primary">重新计算</button>
           <a id="export-csv" class="ghost link" href="#">导出指标 CSV</a>
         </div>
         <div id="balance-summary" class="summary-grid"></div>
         <div id="balance-radar-wrap"><canvas id="balance-radar" width="360" height="360"></canvas></div>
         <div id="balance-trials"></div>
+      </div>
+      <div id="tab-modality" class="tab hidden">
+        <div id="modality-body"></div>
       </div>
       <div id="tab-playback" class="tab hidden">
         <div class="toolbar">
@@ -128,7 +134,7 @@
   </main>
 
   <footer class="footer muted">
-    数据来源：成员一原始采集 · 成员二姿态/同步 · 成员三评价指标（本软件自动计算）· 本界面为可视化与系统集成
+    数据来源：成员一原始采集 · 成员二姿态/同步 · 成员三评价指标与模态分析 · 本界面为可视化与系统集成
   </footer>
 
   <script src="js/api.js"></script>
