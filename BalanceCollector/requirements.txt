@@ -1,6 +1,0 @@
-# BalanceCollector 依赖（阶段 1 命令行工具 + 阶段 3 桌面工作台）
-# 实测环境：Python 3.13.5，Windows 11
-# bleak 3.1.0 会自动安装 winrt-* 依赖
-bleak==3.1.0
-# 阶段 3 PySide6 桌面工作台（本机已安装 6.8.3）
-PySide6==6.8.3
